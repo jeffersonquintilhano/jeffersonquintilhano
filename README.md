@@ -5,7 +5,7 @@
 <p align="center">
   💻 <strong>Estudante de Big Data para Negócios </strong> na FATEC Ipiranga  
   <br>
-  📊 Apaixonado por dados, tecnologia e aprendizado contínuo  
+  📊 Aprendendo dados, programação e tecnologia
   <br>
   🧠 28 anos | Brasil 🇧🇷
 </p>
