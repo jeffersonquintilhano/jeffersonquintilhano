@@ -25,8 +25,31 @@ Tenho objetivo de seguir carreira na área de **Data Science**.
 ### 🧩 Tecnologias e Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgresql,mysql,git,github,vscode,powerbi,excel&theme=dark" />
-</p>
+<a href="https://www.python.org" target="_blank" >
+  <img src="https://www.python.org/static/img/python-logo-large.c36dccadd999.png?1694722768" height="50" alt="Python logo">
+  <img width="12" />
+</a>
+<a href="https://www.postgresql.org" target="_blank">
+  <img src="https://www.postgresql.org/media/img/about/press/elephant.png" height="50" alt="Postgre logo">
+  <img width="12" />
+</a>
+<a href="https://www.microsoft.com/pt-br/power-platform/products/power-bi/getting-started-with-power-bi" target="_blank">
+  <img src="https://www.microsoft.com/content/dam/microsoft/final/en-us/microsoft-product-and-services/power-platform/icon-powerBI.svg" height="50" alt="Power BI logo">
+  <img width="12" />
+</a>
+<a href="https://code.visualstudio.com/" target="_blank">
+  <img src="https://code.visualstudio.com/assets/branding/code-stable.png" height="50" alt="Visual Studio Code logo">
+  <img width="12" />
+</a>
+<a href="https://git-scm.com/" target="_blank">
+  <img src="https://git-scm.com//images/logos/downloads/Git-Icon-1788C.png" height="50" alt="Git logo">
+  <img width="12" />
+</a>
+<a href="https://excel.cloud.microsoft/pt-br/" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg/1280px-Microsoft_Office_Excel_%282019%E2%80%932025%29.svg.png?_=20190925171014" height="47" alt="Excel logo">
+  <img width="12" />
+</a>
+
 
 ---
 
@@ -41,17 +64,12 @@ Tenho objetivo de seguir carreira na área de **Data Science**.
 ---
 
 > *"Os Dados contam histórias, e os contadores de história tem o poder de escrever o futuro"*  
-> — Jefferson Quintilhano
+
 
 ---
 
 <p align="center">
-  <a href="https://github.com/JeffersonQuintilhano">
-    <img src="https://img.shields.io/badge/GitHub-%230A0A0A.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:seuemail@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%238A2BE2.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+ 
   <a href="https://www.linkedin.com/in/seulinkedin/">
     <img src="https://img.shields.io/badge/LinkedIn-%230072b1.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
